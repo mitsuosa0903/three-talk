@@ -1,6 +1,6 @@
 # 3人会話AIアプリ 設計書（v1.0）
 
-Dec 18, 2026 · @Mitsunobu Osatani
+Dec 18, 2026
 
 仕様書 v1.1 の Step 1〜2（動作確認とMVP）を作るための設計。TypeScriptだけで書き、サーバーは持たない。
 

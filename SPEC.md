@@ -1,6 +1,6 @@
 # 3人会話AIアプリ 仕様書（v1.1）
 
-Dec 18, 2026 · @Mitsunobu Osatani
+Dec 18, 2026
 
 ## 概要と目的
 
